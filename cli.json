@@ -5,8 +5,8 @@
     "scrollbar": true
   },
   "keybinds": {
-    "leader": "ctrl+x",
-    "app.exit": "ctrl+c,<leader>q",
+    "leader": "ctrl+space",
+    "app.exit": "<leader>q",
     "prompt.editor": "<leader>e",
     "theme.switch": "<leader>t",
     "session.sidebar.toggle": "<leader>b",
