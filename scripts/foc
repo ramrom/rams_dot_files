@@ -1,0 +1,34 @@
+#!/bin/sh
+
+# FOC - Fzf over opencode sessions
+
+usage() { echo 'Usage: foc [ -h(help) ]'
+          echo '           [ ]'; }
+
+while getopts 'hikd:t:wj:' x; do
+    case $x in
+        h) usage && exit 1 ;;
+        *) echo && usage && exit 1 ;;
+    esac
+done
+shift $(($OPTIND - 1))
+
+PREVIEW_CMD='sess_id=$(echo {} | awk '\''{print $1}'\''); opencode session export ${sess_id} | jq -C .'
+
+out=$(opencode session list | fzf +m --exit-0 --height 100% \
+    --header=$'ctrl-o->continue' \
+    --expect='ctrl-o' \
+    --preview "$PREVIEW_CMD" \
+    --preview-window=:wrap)
+
+key=$(echo "$out" | head -1)
+session=$(echo "$out" | tail -1)
+if [ -n "$session" ]; then
+    case "$key" in
+        "ctrl-o")
+            SESSION_ID=$(echo ${session} | awk '{print $1}')
+            opencode --session ${SESSION_ID} ;;
+        *)
+            echo $out ;;
+    esac
+fi
