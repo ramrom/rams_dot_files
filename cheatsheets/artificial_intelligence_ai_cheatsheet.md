@@ -15,6 +15,7 @@
 ## CODING AGENTS
 - github copilot - propietary coding agent built for pair programming and tight integration into editors
 - opencode - opensource CLI coding agent written in typscript
+    - `opencode run "what is the meaning of life"` - headlessly run a prompt
 - crush - a fork of opencode, written in go
 - claude code - propietary cli by anthropic for claude only
     - good 2026 claude vs opencode comparison - https://www.builder.io/blog/opencode-vs-claude-code

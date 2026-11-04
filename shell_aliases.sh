@@ -156,6 +156,7 @@ alias frgst='frg -f "-tscala"'
 alias fabe="cd ~/.config/fabric"
 alias oc='opencode'
 alias occ='opencode --continue'
+alias ocr='opencode run '
 
 # FZF
 alias fa='ff -d 1 -k'
