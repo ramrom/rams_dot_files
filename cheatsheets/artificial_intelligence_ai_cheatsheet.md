@@ -94,6 +94,7 @@
     - `opencode session list`  - list sessions
     - `opencode -c` - continue last session
     - `opencode -s sess_XXXX` - continue specific session
+    - `ctrl`+`p` - in console this will bring up commands pane
 ### GEMINI
 - created by google
 ### CHATGPT

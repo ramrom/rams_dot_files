@@ -8,7 +8,8 @@
         "command": ["npx", "-y", "@a-bonus/google-docs-mcp"],
         "environment": {
           "GOOGLE_CLIENT_ID": "{env:GOOGLE_API_CLIENT_ID}",
-          "GOOGLE_CLIENT_SECRET": "{env:GOOGLE_API_CLIENT_SECRET}"
+          "GOOGLE_CLIENT_SECRET": "{env:GOOGLE_API_CLIENT_SECRET}",
+          "MCP_TOOL_GROUPS": "drive,docs"
         }
       }
     }
