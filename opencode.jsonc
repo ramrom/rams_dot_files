@@ -2,6 +2,15 @@
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
     "servers": {
+      "sensamarket": {
+        "type": "remote",
+        "url": "https://mcp.sensamarket.com/mcp",
+        "oauth": {
+          "scope": "sensamarket",
+          "callback_port": 19876,
+          "redirect_uri": "http://127.0.0.1:19876/callback"
+        }
+      },
       "google-docs": {
         "enabled": true,
         "type": "local",
