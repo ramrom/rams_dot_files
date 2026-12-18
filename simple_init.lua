@@ -483,7 +483,7 @@ require("lazy").setup({
     { "olimorris/onedarkpro.nvim", lazy = false, config = LoadOneDarkProConfig, priority = 1000 },
     'tpope/vim-surround',
     'tpope/vim-repeat',
-    { 'lewis6991/gitsigns.nvim', config = LoadGitSigns, event = "VeryLazy" },
+    { 'lewis6991/gitsigns.nvim', config = LoadGitSigns, tag = "v1.0.2", event = "VeryLazy" },
 
     --- fuzzy find
     { 'ibhagwan/fzf-lua', config = LoadFzfLua, dependencies = { 'nvim-tree/nvim-web-devicons' }, event = 'VeryLazy' },
